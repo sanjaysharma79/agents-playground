@@ -20,12 +20,16 @@ Windows (PowerShell): venv\Scripts\Activate.ps1
 Mac: source venv/bin/activate
 ```
 
-setup using conda
-```
+Setup using conda
+
+```bash
 conda create --name agents python=3.12.4
 conda activate agents
+```
 
-conda deactivate  # Run it once done
+Deactivate the environment: 
+```bash
+conda deactivate
 ```
 
 2. Install dependencies:
